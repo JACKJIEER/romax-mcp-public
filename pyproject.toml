@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "romax-mcp"
+version = "0.10.0"
+description = "Local MCP tools for Romax DT native assembly, batch studies and REXS exchange"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.26,<2", "pydantic>=2.11,<3", "lxml>=5,<7"]
+
+[project.optional-dependencies]
+desktop = ["pywin32>=308; sys_platform=='win32'", "comtypes>=1.4.12; sys_platform=='win32'"]
+cad = ["cadquery-ocp>=8,<9"]
+housing = ["cadquery-ocp>=8,<9","numpy>=1.26,<3","scipy>=1.11,<2","vtk>=9.3,<10"]
+report = ["reportlab>=4.2,<5"]
+
+[project.scripts]
+romax-mcp = "romax_mcp.server:main"

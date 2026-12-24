@@ -1,0 +1,24 @@
+{
+  "name": "TeachingPair",
+  "shafts": [
+    {
+      "origin": [0, 0, 0],
+      "sections": [[110, 20]],
+      "supports": [
+        {"x": 12, "width": 14, "radial_n_m": 100000000, "axial_n_m": 50000000},
+        {"x": 98, "width": 14, "radial_n_m": 100000000, "axial_n_m": 0}
+      ]
+    },
+    {
+      "origin": [0, 80, 0],
+      "sections": [[110, 25]],
+      "supports": [
+        {"x": 12, "width": 14, "radial_n_m": 100000000, "axial_n_m": 50000000},
+        {"x": 98, "width": 14, "radial_n_m": 100000000, "axial_n_m": 0}
+      ]
+    }
+  ],
+  "pairs": [
+    {"x": 55, "teeth": [20, 60], "widths": [20, 18], "mn": 2, "alpha_n_deg": 20, "beta_deg": 0}
+  ]
+}
